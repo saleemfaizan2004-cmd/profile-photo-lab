@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Profile photo | Studio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <a class="wordmark" href="./" aria-label="Studio home">
+          <span class="wordmark-mark" aria-hidden="true">s</span>
+          <span>studio</span>
+        </a>
+        <span class="header-note">PROFILE SETTINGS</span>
+      </header>
+
+      <section class="profile-panel" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow">MAKE IT YOURS</p>
+          <h1 id="page-title">A little more <span>you.</span></h1>
+          <p class="intro-copy">Add a profile photo so people can put a face to your name.</p>
+        </div>
+
+        <div class="photo-editor">
+          <div class="avatar" aria-label="Profile photo preview">
+            <span id="avatarFallback" class="avatar-fallback" aria-hidden="true">FS</span>
+            <img id="photoPreview" class="photo-preview" alt="Profile photo preview" hidden>
+            <span class="online-indicator" aria-label="Online"></span>
+          </div>
+
+          <div class="photo-details">
+            <h2>Profile photo</h2>
+            <p class="photo-hint">A clear photo helps others recognize you.</p>
+            <div class="actions">
+              <button id="choosePhotoButton" class="button button-primary" type="button">Upload photo</button>
+              <button id="removePhotoButton" class="button button-secondary" type="button" disabled>Remove</button>
+              <input
+                id="photoInput"
+                class="visually-hidden"
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                aria-label="Choose a profile photo"
+                aria-describedby="photoRequirements photoStatus"
+              >
+            </div>
+            <p id="photoRequirements" class="requirements">JPG, PNG or WebP · Up to 5 MB</p>
+            <p id="photoStatus" class="status" role="status" aria-live="polite">No photo selected yet.</p>
+          </div>
+        </div>
+
+        <div class="profile-footer">
+          <span class="footer-avatar" aria-hidden="true">FS</span>
+          <span><strong>Faizan Saleem</strong><small>Personal profile</small></span>
+          <span class="footer-check" aria-hidden="true">✓</span>
+        </div>
+      </section>
+
+      <footer class="page-footer">YOUR SPACE, YOUR STORY <span>✦</span></footer>
+    </main>
+  </body>
+</html>
