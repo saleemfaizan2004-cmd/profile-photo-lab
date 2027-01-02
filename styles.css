@@ -193,6 +193,11 @@ h1 {
   outline-offset: 3px;
 }
 
+.photo-actions:focus-within .button-primary {
+  outline: 3px solid rgb(102 126 234 / 35%);
+  outline-offset: 3px;
+}
+
 .button-primary {
   background: #4e62c8;
   color: #fff;
@@ -238,10 +243,6 @@ h1 {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   clip-path: inset(50%);
-}
-
-.visually-hidden:focus-visible + * {
-  outline: 3px solid rgb(102 126 234 / 35%);
 }
 
 footer {
